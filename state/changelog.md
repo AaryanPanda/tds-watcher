@@ -366,3 +366,15 @@ Diff — https://tds.s-anand.net/2026-09/:
   +Week-7 | GA7 | — | Wed 02 Dec | Mon 14 Dec |
   +Week-8 | GA8 | — | Wed 09 Dec | Mon 21 Dec |
 ```
+
+## TDS: ✏️ GA5 Q1 "RAG Colosseum: 20-Probe Deployment Gauntlet (50-Passage Knowledge Base)" wording was updated
+
+```
+📢 TDS 2026-09 update — Tue 24 Nov, 10:00 AM IST
+
+• ✏️ GA5 Q1 "RAG Colosseum: 20-Probe Deployment Gauntlet (50-Passage Knowledge Base)" wording was updated
+• ✏️ GA5 Q2 "Dual Embedding Alignment: Ollama, FAISS, and Rank Correlation" wording was updated
+• ✏️ GA5 Q3 "Track the red ball" wording was updated
+• ✏️ GA5 Q4 "Harness Engineering: Contextual Safety and Model Routing" wording was updated
+• 🆕 New question in GA5 (Q5): Time Use Charts: which data story would you share?
+```

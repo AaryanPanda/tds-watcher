@@ -1,7 +1,7 @@
 {
   "email_quota": {
-    "day": "2026-11-20",
-    "sent": 22
+    "day": "2026-11-24",
+    "sent": 23
   },
   "exams": {
     "tds-2026-09-ga0": {
@@ -716,7 +716,8 @@
         "q-ball-tracker-server": null,
         "q-harness-safety-router-server": null,
         "q-ollama-faiss-rank-correlation-server": null,
-        "q-rag-colosseum-server": null
+        "q-rag-colosseum-server": null,
+        "q-time-use-review-server": "2026-11-24T10:00:19+05:30"
       },
       "info": {
         "end": "2026-11-27T23:59:59+05:30",
@@ -728,7 +729,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "a55dfecd1912",
+          "hash": "d7db9649cb3a",
           "id": "q-rag-colosseum-server",
           "opens_at": null,
           "own_deadline": false,
@@ -737,7 +738,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "5f6d7b327135",
+          "hash": "02aaa2613d63",
           "id": "q-ollama-faiss-rank-correlation-server",
           "opens_at": null,
           "own_deadline": false,
@@ -746,7 +747,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "ee515507c9b2",
+          "hash": "ad8f311c0dca",
           "id": "q-ball-tracker-server",
           "opens_at": null,
           "own_deadline": false,
@@ -755,11 +756,20 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "eb4392a03762",
+          "hash": "43ed2bd381a9",
           "id": "q-harness-safety-router-server",
           "opens_at": null,
           "own_deadline": false,
           "title": "Harness Engineering: Contextual Safety and Model Routing"
+        },
+        {
+          "closes_at": null,
+          "dates": [],
+          "hash": "81430b203eb1",
+          "id": "q-time-use-review-server",
+          "opens_at": null,
+          "own_deadline": false,
+          "title": "Time Use Charts: which data story would you share?"
         }
       ]
     },
@@ -912,6 +922,17 @@
     }
   },
   "history": [
+    {
+      "at": "2026-11-24T10:00:22+05:30",
+      "commits": [],
+      "items": [
+        "✏️ GA5 Q1 \"RAG Colosseum: 20-Probe Deployment Gauntlet (50-Passage Knowledge Base)\" wording was updated",
+        "✏️ GA5 Q2 \"Dual Embedding Alignment: Ollama, FAISS, and Rank Correlation\" wording was updated",
+        "✏️ GA5 Q3 \"Track the red ball\" wording was updated",
+        "✏️ GA5 Q4 \"Harness Engineering: Contextual Safety and Model Routing\" wording was updated",
+        "🆕 New question in GA5 (Q5): Time Use Charts: which data story would you share?"
+      ]
+    },
     {
       "at": "2026-11-20T14:00:18+05:30",
       "commits": [
