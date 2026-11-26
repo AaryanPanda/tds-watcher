@@ -729,7 +729,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "d7db9649cb3a",
+          "hash": "ac9bf2d7b865",
           "id": "q-rag-colosseum-server",
           "opens_at": null,
           "own_deadline": false,
@@ -738,7 +738,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "02aaa2613d63",
+          "hash": "c2a7c1c47770",
           "id": "q-ollama-faiss-rank-correlation-server",
           "opens_at": null,
           "own_deadline": false,
@@ -747,7 +747,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "ad8f311c0dca",
+          "hash": "5ea581837f4c",
           "id": "q-ball-tracker-server",
           "opens_at": null,
           "own_deadline": false,
@@ -765,7 +765,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "81430b203eb1",
+          "hash": "8519534a63b5",
           "id": "q-time-use-review-server",
           "opens_at": null,
           "own_deadline": false,
@@ -922,6 +922,16 @@
     }
   },
   "history": [
+    {
+      "at": "2026-11-26T15:45:25+05:30",
+      "commits": [],
+      "items": [
+        "✏️ GA5 Q1 \"RAG Colosseum: 20-Probe Deployment Gauntlet (50-Passage Knowledge Base)\" wording was updated",
+        "✏️ GA5 Q2 \"Dual Embedding Alignment: Ollama, FAISS, and Rank Correlation\" wording was updated",
+        "✏️ GA5 Q3 \"Track the red ball\" wording was updated",
+        "✏️ GA5 Q5 \"Time Use Charts: which data story would you share?\" wording was updated"
+      ]
+    },
     {
       "at": "2026-11-24T10:00:22+05:30",
       "commits": [],
