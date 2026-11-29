@@ -401,3 +401,21 @@ Diff — https://tds.s-anand.net/2026-09/:
 
 ⏳ Due within 3 days: ROE due Sun 29 Nov, 1:45 PM
 ```
+
+## TDS: 🚀 ROE (Remote Online Exam) is now LIVE: https://exam.sanand.workers.dev/tds-2026-09-roe (due Sun 29 Nov, 1:45 PM)
+
+```
+📢 TDS 2026-09 update — Sun 29 Nov, 08:30 AM IST
+
+• 🚀 ROE (Remote Online Exam) is now LIVE: https://exam.sanand.workers.dev/tds-2026-09-roe (due Sun 29 Nov, 1:45 PM)
+
+⏳ Due within 3 days: ROE due Sun 29 Nov, 1:45 PM
+
+Commits:
+  2026-11-29 08:20  Update Remote Online Exam reference in README  (18b752d)
+
+Diff — 2026-09/README.md:
+  -| Remote Online Exam                                       | **ROE**        |    20% | Sun 29 Nov, 1:00 PM | Sun 29 Nov, 1:45 PM |
+  +| Remote Online Exam                                       | [**ROE**][RO1] |    20% | Sun 29 Nov, 1:00 PM | Sun 29 Nov, 1:45 PM |
+  +[RO1]: https://exam.sanand.workers.dev/tds-2026-09-roe
+```

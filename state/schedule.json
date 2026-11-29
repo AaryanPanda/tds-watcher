@@ -86,7 +86,7 @@
   "ROE": {
     "content": "Remote Online Exam",
     "due": "Sun 29 Nov, 1:45 PM",
-    "link": "",
+    "link": "https://exam.sanand.workers.dev/tds-2026-09-roe",
     "release": "Sun 29 Nov, 1:00 PM",
     "weight": "20%"
   }
