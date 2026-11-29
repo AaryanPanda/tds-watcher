@@ -419,3 +419,25 @@ Diff — 2026-09/README.md:
   +| Remote Online Exam                                       | [**ROE**][RO1] |    20% | Sun 29 Nov, 1:00 PM | Sun 29 Nov, 1:45 PM |
   +[RO1]: https://exam.sanand.workers.dev/tds-2026-09-roe
 ```
+
+## TDS: ⏰ ROE (Remote Online Exam) deadline changed: Sun 29 Nov, 1:45 PM → Enter before 1:45 PM. 45 min from entry
+
+```
+📢 TDS 2026-09 update — Sun 29 Nov, 11:15 AM IST
+
+• ⏰ ROE (Remote Online Exam) deadline changed: Sun 29 Nov, 1:45 PM → Enter before 1:45 PM. 45 min from entry
+• ✏️ Course page changed: https://tds.s-anand.net/2026-09/
+
+Commits:
+  2026-11-29 13:32  Clarify ROE entry and personal exam time  (770a81f)
+
+Diff — 2026-09/README.md:
+  -| Remote Online Exam                                       | [**ROE**][RO1] |    20% | Sun 29 Nov, 1:00 PM | Sun 29 Nov, 1:45 PM |
+  +| Remote Online Exam                                       | [**ROE**][RO1] |    20% | Sun 29 Nov, 1:00 PM | Enter before 1:45 PM. 45 min from entry |
+  +- **ROE (Sun 29 Nov)**: open the [ROE][RO1] and sign in with your IIT Madras account. You can enter the maze from 1:00 PM until just before 1:45 PM IST. You get 45 minutes from when _you_ enter (enter at 1:44 PM and you play until 2:29 PM), plus any time you earn in the maze. AI agents, code, automation and sharing solvers are allowed. Some tasks need you to work with other students. The maze keeps every mark on its server, so your marks count even if your browser closes or Save fails. Time accommodations appear in the maze by themselves.
+
+Diff — https://tds.s-anand.net/2026-09/:
+  -Remote Online Exam | ROE | 20% | Sun 29 Nov, 1:00 PM | Sun 29 Nov, 1:45 PM |
+  +Remote Online Exam | ROE | 20% | Sun 29 Nov, 1:00 PM | Enter before 1:45 PM. 45 min from entry |
+  +ROE (Sun 29 Nov) : open the ROE and sign in with your IIT Madras account. You can enter the maze from 1:00 PM until just before 1:45 PM IST. You get 45 minutes from when you enter (enter at 1:44 PM and you play until 2:29 PM), plus any time you earn in the maze. AI agents, code, automation and sharing solvers are allowed. Some tasks need you to work with other students. The maze keeps every mark on its server, so your marks count even if your browser closes or Save fails. Time accommodations appear in the maze by themselves.
+```
