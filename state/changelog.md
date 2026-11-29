@@ -441,3 +441,27 @@ Diff — https://tds.s-anand.net/2026-09/:
   +Remote Online Exam | ROE | 20% | Sun 29 Nov, 1:00 PM | Enter before 1:45 PM. 45 min from entry |
   +ROE (Sun 29 Nov) : open the ROE and sign in with your IIT Madras account. You can enter the maze from 1:00 PM until just before 1:45 PM IST. You get 45 minutes from when you enter (enter at 1:44 PM and you play until 2:29 PM), plus any time you earn in the maze. AI agents, code, automation and sharing solvers are allowed. Some tasks need you to work with other students. The maze keeps every mark on its server, so your marks count even if your browser closes or Save fails. Time accommodations appear in the maze by themselves.
 ```
+
+## TDS: ⏰ ROE (Remote Online Exam) deadline changed: Enter before 1:45 PM. 45 min from entry → Enter before 1:15 PM. 45 min
+
+```
+📢 TDS 2026-09 update — Sun 29 Nov, 12:15 PM IST
+
+• ⏰ ROE (Remote Online Exam) deadline changed: Enter before 1:45 PM. 45 min from entry → Enter before 1:15 PM. 45 min from entry
+• ✏️ Course page changed: https://tds.s-anand.net/2026-09/
+
+Commits:
+  2026-11-29 14:43  ROE: enter the maze before 1:15 PM; save by 2:00 PM  (ce75461)
+
+Diff — 2026-09/README.md:
+  -| Remote Online Exam                                       | [**ROE**][RO1] |    20% | Sun 29 Nov, 1:00 PM | Enter before 1:45 PM. 45 min from entry |
+  +| Remote Online Exam                                       | [**ROE**][RO1] |    20% | Sun 29 Nov, 1:00 PM | Enter before 1:15 PM. 45 min from entry |
+  -- **ROE (Sun 29 Nov)**: open the [ROE][RO1] and sign in with your IIT Madras account. You can enter the maze from 1:00 PM until just before 1:45 PM IST. You get 45 minutes from when _you_ enter (enter at 1:44 PM and you play until 2:29 PM), plus any time you earn in the maze. AI agents, code, automation and sharing solvers are allowed. Some tasks need you to work with other students. The maze keeps every mark on its server, so your marks count even if your browser closes or Save fails. Time accommodations appear in the maze by themselves.
+  +- **ROE (Sun 29 Nov)**: open the [ROE][RO1] and sign in with your IIT Madras account. You can enter the maze from 1:00 PM until just before 1:15 PM IST. You get 45 minutes from when _you_ enter (enter at 1:14 PM and you play until 1:59 PM), plus any time you earn in the maze. Save your result on the exam page by 2:00 PM. AI agents, code, automation and sharing solvers are allowed. Some tasks need you to work with other students. The maze keeps every mark on its server, so your marks count even if your browser closes or Save fails. Time accommodations appear in the maze by themselves.
+
+Diff — https://tds.s-anand.net/2026-09/:
+  -Remote Online Exam | ROE | 20% | Sun 29 Nov, 1:00 PM | Enter before 1:45 PM. 45 min from entry |
+  +Remote Online Exam | ROE | 20% | Sun 29 Nov, 1:00 PM | Enter before 1:15 PM. 45 min from entry |
+  -ROE (Sun 29 Nov) : open the ROE and sign in with your IIT Madras account. You can enter the maze from 1:00 PM until just before 1:45 PM IST. You get 45 minutes from when you enter (enter at 1:44 PM and you play until 2:29 PM), plus any time you earn in the maze. AI agents, code, automation and sharing solvers are allowed. Some tasks need you to work with other students. The maze keeps every mark on its server, so your marks count even if your browser closes or Save fails. Time accommodations appear in the maze by themselves.
+  +ROE (Sun 29 Nov) : open the ROE and sign in with your IIT Madras account. You can enter the maze from 1:00 PM until just before 1:15 PM IST. You get 45 minutes from when you enter (enter at 1:14 PM and you play until 1:59 PM), plus any time you earn in the maze. Save your result on the exam page by 2:00 PM. AI agents, code, automation and sharing solvers are allowed. Some tasks need you to work with other students. The maze keeps every mark on its server, so your marks count even if your browser closes or Save fails. Time accommodations appear in the maze by themselves.
+```

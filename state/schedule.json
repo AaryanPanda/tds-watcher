@@ -85,7 +85,7 @@
   },
   "ROE": {
     "content": "Remote Online Exam",
-    "due": "Enter before 1:45 PM. 45 min from entry",
+    "due": "Enter before 1:15 PM. 45 min from entry",
     "link": "https://exam.sanand.workers.dev/tds-2026-09-roe",
     "release": "Sun 29 Nov, 1:00 PM",
     "weight": "20%"
