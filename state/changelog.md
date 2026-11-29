@@ -391,3 +391,13 @@ Diff — https://tds.s-anand.net/2026-09/:
 
 ⏳ Due within 3 days: GA5 due Fri 27 Nov, 11:59 PM; ROE due Sun 29 Nov, 1:45 PM
 ```
+
+## TDS: 👀 ROE is already live on the exam portal (0 questions), before the course page links it: https://exam.sanand.worker
+
+```
+📢 TDS 2026-09 update — Sun 29 Nov, 07:45 AM IST
+
+• 👀 ROE is already live on the exam portal (0 questions), before the course page links it: https://exam.sanand.workers.dev/tds-2026-09-roe
+
+⏳ Due within 3 days: ROE due Sun 29 Nov, 1:45 PM
+```

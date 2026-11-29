@@ -1,7 +1,7 @@
 {
   "email_quota": {
-    "day": "2026-11-24",
-    "sent": 23
+    "day": "2026-11-29",
+    "sent": 24
   },
   "exams": {
     "tds-2026-09-ga0": {
@@ -919,9 +919,26 @@
           "title": "Invisible Ink: read phone writing (10 bonus marks later)"
         }
       ]
+    },
+    "tds-2026-09-roe": {
+      "first_seen": {},
+      "info": {
+        "end": "2026-11-29T16:00:00+05:30",
+        "start": "2026-11-29T13:00:00+05:30",
+        "title": "TDS 2026 Sep ROE"
+      },
+      "label": "ROE",
+      "questions": []
     }
   },
   "history": [
+    {
+      "at": "2026-11-29T07:45:22+05:30",
+      "commits": [],
+      "items": [
+        "👀 ROE is already live on the exam portal (0 questions), before the course page links it: https://exam.sanand.workers.dev/tds-2026-09-roe"
+      ]
+    },
     {
       "at": "2026-11-26T15:45:25+05:30",
       "commits": [],
