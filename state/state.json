@@ -1,6 +1,6 @@
 {
   "email_quota": {
-    "day": "2026-11-29",
+    "day": "2026-12-01",
     "sent": 24
   },
   "exams": {
@@ -933,6 +933,19 @@
   },
   "history": [
     {
+      "at": "2026-12-01T20:45:25+05:30",
+      "commits": [
+        {
+          "date": "2026-12-01 23:13",
+          "msg": "Add P2 link",
+          "sha": "8632aef"
+        }
+      ],
+      "items": [
+        "🚀 P2 (Project 2) is now LIVE: https://t.me/tdsiitmbot (due Mon 21 Dec)"
+      ]
+    },
+    {
       "at": "2026-11-29T12:15:23+05:30",
       "commits": [
         {
@@ -1282,6 +1295,6 @@
     "https://exam.sanand.workers.dev/tds-2026-09-p2": false,
     "https://exam.sanand.workers.dev/tds-2026-09-roe": false
   },
-  "repo_sha": "ce75461b6184119d2b3593b0eb7f7ca308c812f3",
+  "repo_sha": "8632aefa21386d89ae7bc7e74bb27a842a27aa31",
   "term": "2026-09"
 }

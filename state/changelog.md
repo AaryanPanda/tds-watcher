@@ -465,3 +465,19 @@ Diff — https://tds.s-anand.net/2026-09/:
   -ROE (Sun 29 Nov) : open the ROE and sign in with your IIT Madras account. You can enter the maze from 1:00 PM until just before 1:45 PM IST. You get 45 minutes from when you enter (enter at 1:44 PM and you play until 2:29 PM), plus any time you earn in the maze. AI agents, code, automation and sharing solvers are allowed. Some tasks need you to work with other students. The maze keeps every mark on its server, so your marks count even if your browser closes or Save fails. Time accommodations appear in the maze by themselves.
   +ROE (Sun 29 Nov) : open the ROE and sign in with your IIT Madras account. You can enter the maze from 1:00 PM until just before 1:15 PM IST. You get 45 minutes from when you enter (enter at 1:14 PM and you play until 1:59 PM), plus any time you earn in the maze. Save your result on the exam page by 2:00 PM. AI agents, code, automation and sharing solvers are allowed. Some tasks need you to work with other students. The maze keeps every mark on its server, so your marks count even if your browser closes or Save fails. Time accommodations appear in the maze by themselves.
 ```
+
+## TDS: 🚀 P2 (Project 2) is now LIVE: https://t.me/tdsiitmbot (due Mon 21 Dec)
+
+```
+📢 TDS 2026-09 update — Tue 01 Dec, 08:45 PM IST
+
+• 🚀 P2 (Project 2) is now LIVE: https://t.me/tdsiitmbot (due Mon 21 Dec)
+
+Commits:
+  2026-12-01 23:13  Add P2 link  (8632aef)
+
+Diff — 2026-09/README.md:
+  -| Project 2                                                | **P2**         |    20% | Wed 02 Dec          | Mon 21 Dec          |
+  +| Project 2                                                | [**P2**][P2]   |    20% | Wed 02 Dec          | Mon 21 Dec          |
+  +[P2]: https://t.me/tdsiitmbot
+```
