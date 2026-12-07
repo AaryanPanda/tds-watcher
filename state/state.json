@@ -955,6 +955,25 @@
   },
   "history": [
     {
+      "at": "2026-12-07T18:45:23+05:30",
+      "commits": [
+        {
+          "date": "2026-12-07 18:44",
+          "msg": "Update Sep 2026 Weeks 6–8 schedule and link ROE practice",
+          "sha": "a7a8a70"
+        }
+      ],
+      "items": [
+        "⏰ GA6 (Week-6) deadline changed: Mon 07 Dec → Mon 21 Dec",
+        "📅 GA6 (Week-6) release date changed: Wed 25 Nov → Wed 09 Dec",
+        "⏰ GA7 (Week-7) deadline changed: Mon 14 Dec → Mon 21 Dec",
+        "📅 GA7 (Week-7) release date changed: Wed 02 Dec → Wed 09 Dec",
+        "⏰ GA8 (Week-8) deadline changed: Mon 21 Dec → Mon 28 Dec",
+        "📅 GA8 (Week-8) release date changed: Wed 09 Dec → —",
+        "🗑️ ROE removed from schedule"
+      ]
+    },
+    {
       "at": "2026-12-07T07:00:19+05:30",
       "commits": [],
       "items": [
@@ -1324,6 +1343,6 @@
     "https://exam.sanand.workers.dev/tds-2026-09-p2": false,
     "https://exam.sanand.workers.dev/tds-2026-09-roe": false
   },
-  "repo_sha": "8632aefa21386d89ae7bc7e74bb27a842a27aa31",
+  "repo_sha": "a7a8a70ad6e9efeeda0c21ee3a98ec33c8e0f77a",
   "term": "2026-09"
 }

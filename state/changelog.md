@@ -491,3 +491,31 @@ Diff — 2026-09/README.md:
 
 ⏳ Due within 3 days: GA6 due Mon 07 Dec
 ```
+
+## TDS: ⏰ GA6 (Week-6) deadline changed: Mon 07 Dec → Mon 21 Dec
+
+```
+📢 TDS 2026-09 update — Mon 07 Dec, 06:45 PM IST
+
+• ⏰ GA6 (Week-6) deadline changed: Mon 07 Dec → Mon 21 Dec
+• 📅 GA6 (Week-6) release date changed: Wed 25 Nov → Wed 09 Dec
+• ⏰ GA7 (Week-7) deadline changed: Mon 14 Dec → Mon 21 Dec
+• 📅 GA7 (Week-7) release date changed: Wed 02 Dec → Wed 09 Dec
+• ⏰ GA8 (Week-8) deadline changed: Mon 21 Dec → Mon 28 Dec
+• 📅 GA8 (Week-8) release date changed: Wed 09 Dec → —
+• 🗑️ ROE removed from schedule
+
+Commits:
+  2026-12-07 18:44  Update Sep 2026 Weeks 6–8 schedule and link ROE practice  (a7a8a70)
+
+Diff — 2026-09/README.md:
+  -| Week-6                                                   | **GA6**        |      — | Wed 25 Nov          | Mon 07 Dec          |
+  -| Week-7                                                   | **GA7**        |      — | Wed 02 Dec          | Mon 14 Dec          |
+  -| Week-8                                                   | **GA8**        |      — | Wed 09 Dec          | Mon 21 Dec          |
+  -| Remote Online Exam                                       | [**ROE**][RO1] |    20% | Sun 29 Nov, 1:00 PM | Enter before 1:15 PM. 45 min from entry |
+  +| Week-6                                                   | **GA6**        |      — | Wed 09 Dec          | Mon 21 Dec          |
+  +| Week-7                                                   | **GA7**        |      — | Wed 09 Dec          | Mon 21 Dec          |
+  +| Week-8                                                   | **GA8**        |      — |                     | Mon 28 Dec          |
+  +| Remote Online Exam                                       | [**ROE**][RO1]<br>[ROE practice][Roe Practice] |    20% | Sun 29 Nov, 1:00 PM | Enter before 1:15 PM. 45 min from entry |
+  +[Roe Practice]: https://exam.sanand.workers.dev/tds-2026-09-roe-practice
+```
