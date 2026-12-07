@@ -519,3 +519,22 @@ Diff — 2026-09/README.md:
   +| Remote Online Exam                                       | [**ROE**][RO1]<br>[ROE practice][Roe Practice] |    20% | Sun 29 Nov, 1:00 PM | Enter before 1:15 PM. 45 min from entry |
   +[Roe Practice]: https://exam.sanand.workers.dev/tds-2026-09-roe-practice
 ```
+
+## TDS: ✏️ Course page changed: https://tds.s-anand.net/2026-09/
+
+```
+📢 TDS 2026-09 update — Mon 07 Dec, 07:00 PM IST
+
+• ✏️ Course page changed: https://tds.s-anand.net/2026-09/
+
+Diff — https://tds.s-anand.net/2026-09/:
+  -Week-6 | GA6 | — | Wed 25 Nov | Mon 07 Dec |
+  -Week-7 | GA7 | — | Wed 02 Dec | Mon 14 Dec |
+  -Week-8 | GA8 | — | Wed 09 Dec | Mon 21 Dec |
+  -Remote Online Exam | ROE | 20% | Sun 29 Nov, 1:00 PM | Enter before 1:15 PM. 45 min from entry |
+  +Week-6 | GA6 | — | Wed 09 Dec | Mon 21 Dec |
+  +Week-7 | GA7 | — | Wed 09 Dec | Mon 21 Dec |
+  +Week-8 | GA8 | — | | Mon 28 Dec |
+  +Remote Online Exam | ROE
+  +ROE practice | 20% | Sun 29 Nov, 1:00 PM | Enter before 1:15 PM. 45 min from entry |
+```
