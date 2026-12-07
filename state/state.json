@@ -1,6 +1,6 @@
 {
   "email_quota": {
-    "day": "2026-12-01",
+    "day": "2026-12-07",
     "sent": 24
   },
   "exams": {
@@ -773,6 +773,28 @@
         }
       ]
     },
+    "tds-2026-09-ga6": {
+      "first_seen": {
+        "q-funny-singing-review-server": null
+      },
+      "info": {
+        "end": "2026-12-20T23:59:59.999+05:30",
+        "start": "2026-12-08T00:00:00+05:30",
+        "title": "TDS 2026 Sep GA6"
+      },
+      "label": "GA6",
+      "questions": [
+        {
+          "closes_at": null,
+          "dates": [],
+          "hash": "902af6340ae4",
+          "id": "q-funny-singing-review-server",
+          "opens_at": null,
+          "own_deadline": false,
+          "title": "Funny Singing Review"
+        }
+      ]
+    },
     "tds-2026-09-p1": {
       "first_seen": {
         "q-air-ink-classifier": "2026-11-11T11:15:16+05:30",
@@ -932,6 +954,13 @@
     }
   },
   "history": [
+    {
+      "at": "2026-12-07T07:00:19+05:30",
+      "commits": [],
+      "items": [
+        "👀 GA6 is already live on the exam portal (1 question), before the course page links it: https://exam.sanand.workers.dev/tds-2026-09-ga6"
+      ]
+    },
     {
       "at": "2026-12-01T20:45:25+05:30",
       "commits": [

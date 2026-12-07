@@ -481,3 +481,13 @@ Diff — 2026-09/README.md:
   +| Project 2                                                | [**P2**][P2]   |    20% | Wed 02 Dec          | Mon 21 Dec          |
   +[P2]: https://t.me/tdsiitmbot
 ```
+
+## TDS: 👀 GA6 is already live on the exam portal (1 question), before the course page links it: https://exam.sanand.workers
+
+```
+📢 TDS 2026-09 update — Mon 07 Dec, 07:00 AM IST
+
+• 👀 GA6 is already live on the exam portal (1 question), before the course page links it: https://exam.sanand.workers.dev/tds-2026-09-ga6
+
+⏳ Due within 3 days: GA6 due Mon 07 Dec
+```
