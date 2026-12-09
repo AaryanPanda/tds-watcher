@@ -538,3 +538,42 @@ Diff — https://tds.s-anand.net/2026-09/:
   +Remote Online Exam | ROE
   +ROE practice | 20% | Sun 29 Nov, 1:00 PM | Enter before 1:15 PM. 45 min from entry |
 ```
+
+## TDS: 📄 New page: https://tds.s-anand.net/2026-09/week-6/agent-loops/
+
+```
+📢 TDS 2026-09 update — Wed 09 Dec, 05:45 PM IST
+
+• 📄 New page: https://tds.s-anand.net/2026-09/week-6/agent-loops/
+• 📄 New page: https://tds.s-anand.net/2026-09/week-6/agent-swarms/
+• 📄 New page: https://tds.s-anand.net/2026-09/week-6/agentic-organization/
+• 📄 New page: https://tds.s-anand.net/2026-09/week-6/delegating-to-agents/
+• 📄 New page: https://tds.s-anand.net/2026-09/week-6/self-improving-loops/
+• 📄 New page: https://tds.s-anand.net/2026-09/week-6/sub-agents/
+• 📄 New page: https://tds.s-anand.net/2026-09/week-6/swarm-memory/
+• ✏️ Course page changed: https://tds.s-anand.net/2026-09/
+
+Commits:
+  2026-12-09 17:36  Add Week 6: Agentic Organization for 2026-09 (#590)  (fe5dd18)
+
+Diff — 2026-09/_sidebar.md:
+  -<summary>Week 6</summary>
+  +<summary>Week 6: Agentic Organization</summary>
+  -- [Overview](week-6/README.md)
+  +- [Agentic Organization](week-6/agentic-organization.md)
+  +- [Delegating to One Agent](week-6/delegating-to-agents.md)
+  +- [Agent Loops: Ralph](week-6/agent-loops.md)
+  +- [Self-Improving Loops](week-6/self-improving-loops.md)
+  +- [Sub-Agents](week-6/sub-agents.md)
+  +- [Agent Teams & Swarms](week-6/agent-swarms.md)
+  +- [Shared Memory & Coordination](week-6/swarm-memory.md)
+
+Diff — https://tds.s-anand.net/2026-09/:
+  +Week 6: Agentic Organization Agentic Organization
+  +Delegating to One Agent
+  +Agent Loops: Ralph
+  +Self-Improving Loops
+  +Sub-Agents
+  +Agent Teams & Swarms
+  +Shared Memory & Coordination
+```
