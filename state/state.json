@@ -1,6 +1,6 @@
 {
   "email_quota": {
-    "day": "2026-12-07",
+    "day": "2026-12-10",
     "sent": 24
   },
   "exams": {
@@ -955,6 +955,19 @@
   },
   "history": [
     {
+      "at": "2026-12-10T02:15:22+05:30",
+      "commits": [
+        {
+          "date": "2026-12-10 02:10",
+          "msg": "Update GA6 Link",
+          "sha": "81a84bf"
+        }
+      ],
+      "items": [
+        "🚀 GA6 (Week-6) is now LIVE: https://exam.sanand.workers.dev/tds-2026-09-ga6 (due Mon 21 Dec)"
+      ]
+    },
+    {
       "at": "2026-12-09T18:00:20+05:30",
       "commits": [
         {
@@ -1406,6 +1419,6 @@
     "https://exam.sanand.workers.dev/tds-2026-09-p2": false,
     "https://exam.sanand.workers.dev/tds-2026-09-roe": false
   },
-  "repo_sha": "dc9900d826c8515d06153e826b57d4644bbc3b12",
+  "repo_sha": "81a84bf9f5a9f1ad5614fdace727163a516fa854",
   "term": "2026-09"
 }

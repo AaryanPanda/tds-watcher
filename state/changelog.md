@@ -707,3 +707,21 @@ Diff — https://tds.s-anand.net/2026-09/:
   +Lab 1: Attack a vulnerable agent
   +Lab 2: Break it, then trace it
 ```
+
+## TDS: 🚀 GA6 (Week-6) is now LIVE: https://exam.sanand.workers.dev/tds-2026-09-ga6 (due Mon 21 Dec)
+
+```
+📢 TDS 2026-09 update — Thu 10 Dec, 02:15 AM IST
+
+• 🚀 GA6 (Week-6) is now LIVE: https://exam.sanand.workers.dev/tds-2026-09-ga6 (due Mon 21 Dec)
+
+Commits:
+  2026-12-10 02:10  Update GA6 Link  (81a84bf)
+
+Diff — 2026-09/README.md:
+  -| Week-6                                                   | **GA6**        |      — | Wed 09 Dec          | Mon 21 Dec          |
+  +| Week-6                                                   | [**GA6**][GA6] |      — | Wed 09 Dec          | Mon 21 Dec          |
+  -[P1]:https://exam.sanand.workers.dev/tds-2026-09-p1
+  +[GA6]: https://exam.sanand.workers.dev/tds-2026-09-ga6
+  +[P1]: https://exam.sanand.workers.dev/tds-2026-09-p1
+```
