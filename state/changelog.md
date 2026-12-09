@@ -577,3 +577,133 @@ Diff — https://tds.s-anand.net/2026-09/:
   +Agent Teams & Swarms
   +Shared Memory & Coordination
 ```
+
+## TDS: 📄 New page: https://tds.s-anand.net/2026-09/labs/week-7/01-web-bugs-juice-shop/
+
+```
+📢 TDS 2026-09 update — Wed 09 Dec, 06:00 PM IST
+
+• 📄 New page: https://tds.s-anand.net/2026-09/labs/week-7/01-web-bugs-juice-shop/
+• 📄 New page: https://tds.s-anand.net/2026-09/labs/week-7/02-auth-and-crypto/
+• 📄 New page: https://tds.s-anand.net/2026-09/labs/week-7/03-secrets-and-supply-chain/
+• 📄 New page: https://tds.s-anand.net/2026-09/labs/week-7/04-write-a-bug-report/
+• 📄 New page: https://tds.s-anand.net/2026-09/labs/week-8/01-attack-a-vulnerable-agent/
+• 📄 New page: https://tds.s-anand.net/2026-09/labs/week-8/02-break-it-then-trace-it/
+• 📄 New page: https://tds.s-anand.net/2026-09/week-7/00-rules-of-engagement/
+• 📄 New page: https://tds.s-anand.net/2026-09/week-7/01-lab-setup/
+• 📄 New page: https://tds.s-anand.net/2026-09/week-7/02-owasp-top-10-2025/
+• 📄 New page: https://tds.s-anand.net/2026-09/week-7/03-injection-and-xss/
+• 📄 New page: https://tds.s-anand.net/2026-09/week-7/04-access-control-idor-ssrf-csrf/
+• 📄 New page: https://tds.s-anand.net/2026-09/week-7/05-authentication-sessions-jwt/
+• 📄 New page: https://tds.s-anand.net/2026-09/week-7/06-cryptography-and-tls/
+• 📄 New page: https://tds.s-anand.net/2026-09/week-7/07-secrets-management/
+• 📄 New page: https://tds.s-anand.net/2026-09/week-7/08-dependency-security-sbom/
+• 📄 New page: https://tds.s-anand.net/2026-09/week-7/09-bug-bounty/
+• 📄 New page: https://tds.s-anand.net/2026-09/week-7/10-privacy-basics/
+• 📄 New page: https://tds.s-anand.net/2026-09/week-8/01-prompt-injection-and-lethal-trifecta/
+• 📄 New page: https://tds.s-anand.net/2026-09/week-8/02-mcp-and-tool-security/
+• 📄 New page: https://tds.s-anand.net/2026-09/week-8/03-agent-standards/
+• 📄 New page: https://tds.s-anand.net/2026-09/week-8/04-tracing-and-evals/
+• 📄 New page: https://tds.s-anand.net/2026-09/week-8/05-long-horizon-agents/
+• 📄 New page: https://tds.s-anand.net/2026-09/week-8/06-watch-list/
+• ✏️ Course page changed: https://tds.s-anand.net/2026-09/
+
+Commits:
+  2026-12-09 17:56  Add Sep 2026 Week 7 (security) and Week 8 (AI security, agent engineering) (#587)  (dc9900d)
+
+Diff — 2026-09/_sidebar.md:
+  -<summary>Week 7</summary>
+  +<summary>Week 7: Security, from the Web Up</summary>
+  +- [Rules of Engagement](week-7/00-rules-of-engagement.md)
+  +- [Lab Setup](week-7/01-lab-setup.md)
+  +- [OWASP Top 10 (2025)](week-7/02-owasp-top-10-2025.md)
+  +- [Injection & XSS](week-7/03-injection-and-xss.md)
+  +- [Access Control, IDOR, SSRF, CSRF](week-7/04-access-control-idor-ssrf-csrf.md)
+  +- [Authentication, Sessions & JWT](week-7/05-authentication-sessions-jwt.md)
+  +- [Cryptography & TLS](week-7/06-cryptography-and-tls.md)
+  +- [Secrets Management](week-7/07-secrets-management.md)
+  +- [Dependency Security & SBOMs](week-7/08-dependency-security-sbom.md)
+  +- [Bug Bounties](week-7/09-bug-bounty.md)
+  +- [Privacy Basics](week-7/10-privacy-basics.md)
+  +<div class="tds-link">
+  +
+  +[Lab 1: Web bugs on Juice Shop](labs/week-7/01-web-bugs-juice-shop.md)
+  +[Lab 2: Authentication & cryptography](labs/week-7/02-auth-and-crypto.md)
+  +[Lab 3: Secrets & supply chain](labs/week-7/03-secrets-and-supply-chain.md)
+  +[Lab 4: Write a bug report](labs/week-7/04-write-a-bug-report.md)
+  +
+  … (15 more changed lines)
+
+Diff — 2026-09/week-7/README.md:
+  -cascade:
+  -  draft: true
+  +# Week 7: Security, from the web up
+  -# Week 7
+  +> **How software gets broken, and how to fix it, test the fix and report it. Practised on safe targets, in a sandbox, with the rules of engagement first.**
+  -Content for this week will be published when the week opens.
+  +This is a practitioner week. For each topic you will **understand the mechanism, break it on a safe target, fix it in code and write the test that keeps it fixed**. Week 8 then applies the same thinking to AI agents.
+  +
+  +> ⚖️ Start with the [rules of engagement](00-rules-of-engagement.md). Everything offensive happens only on targets you own or that the course provides.
+  +
+  +## Read in this order
+  +
+  +| # | Page | You will be able to |
+  +|---|---|---|
+  +| 0 | [Rules of engagement](00-rules-of-engagement.md) | Say what you may and may not test, and how to report a real finding. |
+  +| 1 | [Lab setup](01-lab-setup.md) | Run Juice Shop, an intercepting proxy and your personal CTF key. |
+  +| 2 | [OWASP Top 10 (2025)](02-owasp-top-10-2025.md) | Name the ten risks and map each to a page and a lab. |
+  +| 3 | [Injection and XSS](03-injection-and-xss.md) | Recognise injection, fix it with parameters and escaping, and test the fix. |
+  +| 4 | [Access control: IDOR, SSRF, CSRF](04-access-control-idor-ssrf-csrf.md) | Add ownership checks, guard server-side fetches and defend against CSRF. |
+  +| 5 | [Authentication, sessions and JWT](05-authentication-sessions-jwt.md) | Verify tokens properly, set cookie flags, limit guessing and avoid common OAuth mistakes. |
+  … (24 more changed lines)
+
+Diff — 2026-09/week-8/README.md:
+  -cascade:
+  -  draft: true
+  +# Week 8: AI and agent security, then agent engineering
+  -# Week 8
+  +> **Week 7's habits applied to systems that read untrusted text and take actions, followed by how to build agents that are portable, observable and testable.**
+  -Content for this week will be published when the week opens.
+  +## Read in this order
+  +
+  +| # | Page | You will be able to |
+  +|---|---|---|
+  +| 1 | [Prompt injection and the lethal trifecta](01-prompt-injection-and-lethal-trifecta.md) | Explain why an agent with private data, untrusted input and an outbound channel is exploitable, and remove a leg. |
+  +| 2 | [MCP and tool security](02-mcp-and-tool-security.md) | Read a tool's description as an attack surface and audit an MCP server. |
+  +| 3 | [Agent standards: Skills, MCP and A2A](03-agent-standards.md) | Explain the three layers, write a `SKILL.md` and run a tiny MCP server. |
+  +| 4 | [Tracing and evals](04-tracing-and-evals.md) | Add OpenTelemetry spans to an agent and write deterministic, trajectory and judge evals. |
+  +| 5 | [Long-horizon agents](05-long-horizon-agents.md) | Explain why agents lose the plot on long tasks and design a harness that keeps them on track. |
+  +| 6 | [Watch list](06-watch-list.md) | Describe data agents, in-browser models and agent payments, and how mature each is. |
+  +
+  +## Labs
+  +
+  +- [Lab 1: Attack a vulnerable agent](../labs/week-8/01-attack-a-vulnerable-agent.md) (~2 h)
+  … (5 more changed lines)
+
+Diff — https://tds.s-anand.net/2026-09/:
+  +Week 7: Security, from the Web Up Overview
+  +Rules of Engagement
+  +Lab Setup
+  +OWASP Top 10 (/2026-09/2025/)
+  +Injection & XSS
+  +Access Control, IDOR, SSRF, CSRF
+  +Authentication, Sessions & JWT
+  +Cryptography & TLS
+  +Secrets Management
+  +Dependency Security & SBOMs
+  +Bug Bounties
+  +Privacy Basics
+  +Lab 1: Web bugs on Juice Shop
+  +Lab 2: Authentication & cryptography
+  +Lab 3: Secrets & supply chain
+  +Lab 4: Write a bug report
+  +Week 8: AI Security & Agent Engineering Overview
+  +Prompt Injection & the Lethal Trifecta
+  +MCP & Tool Security
+  +Agent Standards: Skills, MCP & A2A
+  +Tracing & Evals
+  +Long-Horizon Agents
+  +Watch List
+  +Lab 1: Attack a vulnerable agent
+  +Lab 2: Break it, then trace it
+```
