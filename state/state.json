@@ -1,6 +1,6 @@
 {
   "email_quota": {
-    "day": "2026-12-10",
+    "day": "2026-12-12",
     "sent": 24
   },
   "exams": {
@@ -775,7 +775,8 @@
     },
     "tds-2026-09-ga6": {
       "first_seen": {
-        "q-funny-singing-review-server": null
+        "q-funny-singing-review-server": null,
+        "q-night-chart-server": "2026-12-12T04:30:14+05:30"
       },
       "info": {
         "end": "2026-12-20T23:59:59.999+05:30",
@@ -787,11 +788,20 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "902af6340ae4",
+          "hash": "bbacbcb6a4fe",
           "id": "q-funny-singing-review-server",
           "opens_at": null,
           "own_deadline": false,
           "title": "Funny Singing Review"
+        },
+        {
+          "closes_at": null,
+          "dates": [],
+          "hash": "5162bb0216ef",
+          "id": "q-night-chart-server",
+          "opens_at": null,
+          "own_deadline": false,
+          "title": "The chart without a CSV"
         }
       ]
     },
@@ -954,6 +964,14 @@
     }
   },
   "history": [
+    {
+      "at": "2026-12-12T04:30:18+05:30",
+      "commits": [],
+      "items": [
+        "✏️ GA6 Q1 \"Funny Singing Review\" wording was updated",
+        "🆕 New question in GA6 (Q2): The chart without a CSV"
+      ]
+    },
     {
       "at": "2026-12-10T02:15:22+05:30",
       "commits": [

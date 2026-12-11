@@ -725,3 +725,12 @@ Diff — 2026-09/README.md:
   +[GA6]: https://exam.sanand.workers.dev/tds-2026-09-ga6
   +[P1]: https://exam.sanand.workers.dev/tds-2026-09-p1
 ```
+
+## TDS: ✏️ GA6 Q1 "Funny Singing Review" wording was updated
+
+```
+📢 TDS 2026-09 update — Sat 12 Dec, 04:30 AM IST
+
+• ✏️ GA6 Q1 "Funny Singing Review" wording was updated
+• 🆕 New question in GA6 (Q2): The chart without a CSV
+```
