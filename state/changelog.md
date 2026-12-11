@@ -734,3 +734,12 @@ Diff — 2026-09/README.md:
 • ✏️ GA6 Q1 "Funny Singing Review" wording was updated
 • 🆕 New question in GA6 (Q2): The chart without a CSV
 ```
+
+## TDS: ✏️ GA6 Q1 "Funny Singing Review" wording was updated
+
+```
+📢 TDS 2026-09 update — Sat 12 Dec, 05:15 AM IST
+
+• ✏️ GA6 Q1 "Funny Singing Review" wording was updated
+• ✏️ GA6 Q2 "The chart without a CSV" wording was updated
+```

@@ -788,7 +788,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "bbacbcb6a4fe",
+          "hash": "ebc1acf6b507",
           "id": "q-funny-singing-review-server",
           "opens_at": null,
           "own_deadline": false,
@@ -797,7 +797,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "5162bb0216ef",
+          "hash": "4461fa7baa55",
           "id": "q-night-chart-server",
           "opens_at": null,
           "own_deadline": false,
@@ -964,6 +964,14 @@
     }
   },
   "history": [
+    {
+      "at": "2026-12-12T05:15:24+05:30",
+      "commits": [],
+      "items": [
+        "✏️ GA6 Q1 \"Funny Singing Review\" wording was updated",
+        "✏️ GA6 Q2 \"The chart without a CSV\" wording was updated"
+      ]
+    },
     {
       "at": "2026-12-12T04:30:18+05:30",
       "commits": [],
