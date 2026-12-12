@@ -751,3 +751,21 @@ Diff — 2026-09/README.md:
 
 • ✏️ GA6 Q1 "Funny Singing Review" wording was updated
 ```
+
+## TDS: ✏️ Course page changed: https://tds.s-anand.net/2026-09/
+
+```
+📢 TDS 2026-09 update — Sat 12 Dec, 08:00 PM IST
+
+• ✏️ Course page changed: https://tds.s-anand.net/2026-09/
+
+Commits:
+  2026-12-12 22:24  Publish TDS assessment and sign-in privacy policy  (1cec9cd)
+
+Diff — 2026-09/README.md:
+  +
+  +[Privacy policy for TDS assessment and sign-in tools](/privacy/).
+
+Diff — https://tds.s-anand.net/2026-09/:
+  +Privacy policy for TDS assessment and sign-in tools .
+```
