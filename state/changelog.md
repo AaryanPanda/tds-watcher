@@ -782,3 +782,16 @@ Diff — https://tds.s-anand.net/2026-09/:
 • 🆕 New question in GA6 (Q5): How much can AI do for 3 cents?
 • 🆕 New question in GA6 (Q6): Judge your classmates' work
 ```
+
+## TDS: ✏️ GA6 Q1 "Funny Singing Review" wording was updated
+
+```
+📢 TDS 2026-09 update — Wed 16 Dec, 08:15 AM IST
+
+• ✏️ GA6 Q1 "Funny Singing Review" wording was updated
+• ✏️ GA6 Q2 "The chart without a CSV" wording was updated
+• ✏️ GA6 Q3 "Make a 10-second ad" wording was updated
+• ✏️ GA6 Q4 "Show me something surprising about India" wording was updated
+• ✏️ GA6 Q5 "How much can AI do for 3 cents?" wording was updated
+• ✏️ GA6 Q6 "Judge your classmates' work" wording was updated
+```
