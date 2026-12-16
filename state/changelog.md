@@ -769,3 +769,16 @@ Diff — 2026-09/README.md:
 Diff — https://tds.s-anand.net/2026-09/:
   +Privacy policy for TDS assessment and sign-in tools .
 ```
+
+## TDS: ✏️ GA6 Q1 "Funny Singing Review" wording was updated
+
+```
+📢 TDS 2026-09 update — Wed 16 Dec, 07:30 AM IST
+
+• ✏️ GA6 Q1 "Funny Singing Review" wording was updated
+• ✏️ GA6 Q2 "The chart without a CSV" wording was updated
+• 🆕 New question in GA6 (Q3): Make a 10-second ad
+• 🆕 New question in GA6 (Q4): Show me something surprising about India
+• 🆕 New question in GA6 (Q5): How much can AI do for 3 cents?
+• 🆕 New question in GA6 (Q6): Judge your classmates' work
+```

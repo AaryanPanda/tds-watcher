@@ -1,6 +1,6 @@
 {
   "email_quota": {
-    "day": "2026-12-12",
+    "day": "2026-12-16",
     "sent": 24
   },
   "exams": {
@@ -776,6 +776,10 @@
     "tds-2026-09-ga6": {
       "first_seen": {
         "q-funny-singing-review-server": null,
+        "q-ga6-ad-server": "2026-12-16T07:30:15+05:30",
+        "q-ga6-animation-server": "2026-12-16T07:30:15+05:30",
+        "q-ga6-card-review-server": "2026-12-16T07:30:15+05:30",
+        "q-ga6-poster-server": "2026-12-16T07:30:15+05:30",
         "q-night-chart-server": "2026-12-12T04:30:14+05:30"
       },
       "info": {
@@ -788,7 +792,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "1804cf52a824",
+          "hash": "313989fe59a9",
           "id": "q-funny-singing-review-server",
           "opens_at": null,
           "own_deadline": false,
@@ -797,11 +801,47 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "4461fa7baa55",
+          "hash": "a050bb4efba1",
           "id": "q-night-chart-server",
           "opens_at": null,
           "own_deadline": false,
           "title": "The chart without a CSV"
+        },
+        {
+          "closes_at": null,
+          "dates": [],
+          "hash": "6b063cdb04a2",
+          "id": "q-ga6-ad-server",
+          "opens_at": null,
+          "own_deadline": false,
+          "title": "Make a 10-second ad"
+        },
+        {
+          "closes_at": null,
+          "dates": [],
+          "hash": "f62decc9daca",
+          "id": "q-ga6-poster-server",
+          "opens_at": null,
+          "own_deadline": false,
+          "title": "Show me something surprising about India"
+        },
+        {
+          "closes_at": null,
+          "dates": [],
+          "hash": "6c4f32c52a57",
+          "id": "q-ga6-animation-server",
+          "opens_at": null,
+          "own_deadline": false,
+          "title": "How much can AI do for 3 cents?"
+        },
+        {
+          "closes_at": null,
+          "dates": [],
+          "hash": "42196b2e45f6",
+          "id": "q-ga6-card-review-server",
+          "opens_at": null,
+          "own_deadline": false,
+          "title": "Judge your classmates' work"
         }
       ]
     },
@@ -964,6 +1004,18 @@
     }
   },
   "history": [
+    {
+      "at": "2026-12-16T07:30:32+05:30",
+      "commits": [],
+      "items": [
+        "✏️ GA6 Q1 \"Funny Singing Review\" wording was updated",
+        "✏️ GA6 Q2 \"The chart without a CSV\" wording was updated",
+        "🆕 New question in GA6 (Q3): Make a 10-second ad",
+        "🆕 New question in GA6 (Q4): Show me something surprising about India",
+        "🆕 New question in GA6 (Q5): How much can AI do for 3 cents?",
+        "🆕 New question in GA6 (Q6): Judge your classmates' work"
+      ]
+    },
     {
       "at": "2026-12-12T20:00:19+05:30",
       "commits": [
