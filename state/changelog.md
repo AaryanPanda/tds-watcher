@@ -795,3 +795,53 @@ Diff — https://tds.s-anand.net/2026-09/:
 • ✏️ GA6 Q5 "How much can AI do for 3 cents?" wording was updated
 • ✏️ GA6 Q6 "Judge your classmates' work" wording was updated
 ```
+
+## TDS: ✏️ GA0 Q23 "Deploy a POST analytics endpoint to Vercel" wording was updated
+
+```
+📢 TDS 2026-09 update — Wed 16 Dec, 10:45 AM IST
+
+• ✏️ GA0 Q23 "Deploy a POST analytics endpoint to Vercel" wording was updated
+• ✏️ GA1 Q1 "VS Code Version" wording was updated
+• ✏️ GA1 Q2 "Find the code in the response headers" wording was updated
+• ✏️ GA1 Q3 "POST HTTP requests with uv" wording was updated
+• ✏️ GA1 Q4 "Run command with npx" wording was updated
+• ✏️ GA1 Q5 "Fix Broken JSON File" wording was updated
+• ✏️ GA1 Q6 "Resolve 12-Factor Config Precedence" wording was updated
+• ✏️ GA1 Q7 "Reorganize Files with Shell Commands" wording was updated
+• ✏️ GA1 Q8 "Extract and Analyze CSV Sales Data from ZIP" wording was updated
+• ✏️ GA1 Q9 "Host your portfolio on GitHub Pages" wording was updated
+• ✏️ GA1 Q10 "Git Forensics: Recover the Leaked Token" wording was updated
+• ✏️ GA1 Q12 "Decode it in the terminal (termlog)" wording was updated
+• ✏️ GA1 Q13 "Build a Live MCP Server" wording was updated
+• ✏️ GA1 Q14 "The Ledger Agent" wording was updated
+• ✏️ GA1 Q15 "Geometric Reasoning: Tangram Silhouette Dissection" wording was updated
+• ✏️ GA2 Q15 "Create a custom Ollama model (termlog)" wording was updated
+• ✏️ P1 Q1 "Predict AI Pipe usage: 2–8 November 2026" wording was updated
+• ✏️ P1 Q2 "TDS Human Exchange: Offer something useful" wording was updated
+• ✏️ P1 Q3 "Motion games: Air Ink character drawing" wording was updated
+• ✏️ P1 Q4 "Trading game: Reconcile the Missing Invoice" wording was updated
+• ✏️ P1 Q5 "Capture 10 facial expressions (preparation for the next task)" wording was updated
+• ✏️ P1 Q6 "Trading game: Human Exchange, Round 1" wording was updated
+• ✏️ P1 Q7 "Trading game: Picture Stories" wording was updated
+• ✏️ P1 Q8 "Train a face-expression classifier (10 bonus marks later)" wording was updated
+• ✏️ P1 Q9 "Invisible Ink: read phone writing (10 bonus marks later)" wording was updated
+• ✏️ GA3 Q1 "Guess your number" wording was updated
+• ✏️ GA3 Q2 "A2A Invoice Agent: decide and act safely" wording was updated
+• ✏️ GA3 Q3 "Safe AI Mailroom: check authority before acting" wording was updated
+• ✏️ GA3 Q4 "Observable Incident Triage: diagnose before acting" wording was updated
+• ✏️ GA3 Q5 "Trading game: Humans Only" wording was updated
+• ✏️ GA3 Q6 "Reconstruct a famous face in 3D" wording was updated
+• ✏️ GA3 Q7 "Morph two faces into a video" wording was updated
+• ✏️ GA3 Q8 "Which faces are easiest to morph?" wording was updated
+• ✏️ GA4 Q1 "Review classmates' GA3 faces (24 comparisons)" wording was updated
+• ✏️ GA4 Q2 "Time Use Charts: make a data poster with your team, live (45 minutes)" wording was updated
+• ✏️ GA4 Q3 "Invent an ROE question" wording was updated
+• ✏️ GA5 Q5 "Time Use Charts: which data story would you share?" wording was updated
+• ✏️ GA6 Q1 "Funny Singing Review" wording was updated
+• ✏️ GA6 Q2 "The chart without a CSV" wording was updated
+• ✏️ GA6 Q3 "Make a 10-second ad" wording was updated
+• ✏️ GA6 Q4 "Show me something surprising about India" wording was updated
+• ✏️ GA6 Q5 "How much can AI do for 3 cents?" wording was updated
+• ✏️ GA6 Q6 "Judge your classmates' work" wording was updated
+```

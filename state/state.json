@@ -238,7 +238,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "ea453e370760",
+          "hash": "2479aca85338",
           "id": "q-vercel-latency",
           "opens_at": null,
           "own_deadline": false,
@@ -274,7 +274,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "b582b586b54c",
+          "hash": "9b4b14e31763",
           "id": "q-vs-code-version",
           "opens_at": null,
           "own_deadline": false,
@@ -283,7 +283,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "6b871e916029",
+          "hash": "9df71de7c1c9",
           "id": "q-http-headers-server",
           "opens_at": null,
           "own_deadline": false,
@@ -292,7 +292,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "b1a548b2385d",
+          "hash": "7b46ef5fb86e",
           "id": "q-uv-http-post",
           "opens_at": null,
           "own_deadline": false,
@@ -301,7 +301,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "eeb8f55ac662",
+          "hash": "c48f6ef56ad1",
           "id": "q-npx-prettier",
           "opens_at": null,
           "own_deadline": false,
@@ -310,7 +310,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "35016d127830",
+          "hash": "c012962e4ef6",
           "id": "q-broken-json-server",
           "opens_at": null,
           "own_deadline": false,
@@ -319,7 +319,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "0d8dc3df8c82",
+          "hash": "7379546026c6",
           "id": "q-config-precedence-server",
           "opens_at": null,
           "own_deadline": false,
@@ -328,7 +328,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "9ae436c63a71",
+          "hash": "4abec281a4d0",
           "id": "q-rename-files-server",
           "opens_at": null,
           "own_deadline": false,
@@ -337,7 +337,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "c5bc8946bc9d",
+          "hash": "a79a695d7862",
           "id": "q-csv-sales-analysis-server",
           "opens_at": null,
           "own_deadline": false,
@@ -346,7 +346,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "2096e3defe04",
+          "hash": "c6507948e4f3",
           "id": "q-github-pages",
           "opens_at": null,
           "own_deadline": false,
@@ -355,7 +355,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "7924811c2219",
+          "hash": "4edad29727ab",
           "id": "q-git-forensics-token-server",
           "opens_at": null,
           "own_deadline": false,
@@ -373,7 +373,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "da058b682950",
+          "hash": "130a2508c39b",
           "id": "q-termlog-rec-server",
           "opens_at": null,
           "own_deadline": false,
@@ -382,7 +382,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "732b1064fea1",
+          "hash": "9fdc72464ef3",
           "id": "q-mcp-server-live-server",
           "opens_at": null,
           "own_deadline": false,
@@ -391,7 +391,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "fe5dacc3037d",
+          "hash": "61d803cff8d7",
           "id": "q-ledger-agent-server",
           "opens_at": null,
           "own_deadline": false,
@@ -400,7 +400,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "8023a77bf308",
+          "hash": "faee753bca9d",
           "id": "q-visual-game-tangram",
           "opens_at": null,
           "own_deadline": false,
@@ -562,7 +562,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "4660796703dd",
+          "hash": "d51d8840fe92",
           "id": "q-termlog-ollama-modelfile-server",
           "opens_at": null,
           "own_deadline": false,
@@ -591,7 +591,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "590029fa0f04",
+          "hash": "c6f5b41dd169",
           "id": "q-guess-number-server",
           "opens_at": null,
           "own_deadline": false,
@@ -600,7 +600,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "03acdddd9115",
+          "hash": "2447f3e314c7",
           "id": "q-a2a-durable-delegate-server-v2",
           "opens_at": null,
           "own_deadline": false,
@@ -609,7 +609,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "c5bea9dade20",
+          "hash": "b397f5a7c459",
           "id": "q-taint-aware-agent-executor-server-v2",
           "opens_at": null,
           "own_deadline": false,
@@ -618,7 +618,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "92385de9e5ca",
+          "hash": "45be2578aca7",
           "id": "q-agent-trace-integrity-server-v2",
           "opens_at": null,
           "own_deadline": false,
@@ -633,7 +633,7 @@
               "text": "Saturday 31 October 2026, 11:59pm"
             }
           ],
-          "hash": "a9f706c33b85",
+          "hash": "8b73ab8fe204",
           "id": "q-trading-humans-only",
           "opens_at": null,
           "own_deadline": false,
@@ -642,7 +642,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "04183cca73a9",
+          "hash": "3723faee07a8",
           "id": "q-3d-face-model",
           "opens_at": null,
           "own_deadline": false,
@@ -651,7 +651,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "58c6c09b49c5",
+          "hash": "b95d8bfba1c1",
           "id": "q-face-morph-video",
           "opens_at": null,
           "own_deadline": false,
@@ -660,7 +660,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "04e39882749f",
+          "hash": "8bf3ef3789ca",
           "id": "q-face-morph-rank",
           "opens_at": null,
           "own_deadline": false,
@@ -685,7 +685,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "5ff5c828d2c1",
+          "hash": "234d98fd3cbb",
           "id": "q-ga4-face-peer-review-server",
           "opens_at": null,
           "own_deadline": false,
@@ -694,7 +694,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "6d3d3f666186",
+          "hash": "a0871c34edec",
           "id": "q-time-use-charts",
           "opens_at": null,
           "own_deadline": false,
@@ -703,7 +703,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "95bf1f271fc6",
+          "hash": "17d9e80c13d0",
           "id": "q-roe-ideas",
           "opens_at": null,
           "own_deadline": false,
@@ -765,7 +765,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "8519534a63b5",
+          "hash": "c26666a3b9be",
           "id": "q-time-use-review-server",
           "opens_at": null,
           "own_deadline": false,
@@ -792,7 +792,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "af33924fff09",
+          "hash": "fd33ad1ea991",
           "id": "q-funny-singing-review-server",
           "opens_at": null,
           "own_deadline": false,
@@ -801,7 +801,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "829985e9da0d",
+          "hash": "a7b072fff6a2",
           "id": "q-night-chart-server",
           "opens_at": null,
           "own_deadline": false,
@@ -810,7 +810,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "032d0590c8fa",
+          "hash": "f1d666bbcf20",
           "id": "q-ga6-ad-server",
           "opens_at": null,
           "own_deadline": false,
@@ -819,7 +819,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "0a049952a440",
+          "hash": "6511a71e3cc8",
           "id": "q-ga6-poster-server",
           "opens_at": null,
           "own_deadline": false,
@@ -828,7 +828,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "e63693f0a7a6",
+          "hash": "92b6b7898f38",
           "id": "q-ga6-animation-server",
           "opens_at": null,
           "own_deadline": false,
@@ -837,7 +837,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "4bf7b5fa79a2",
+          "hash": "0c29fad55fe4",
           "id": "q-ga6-card-review-server",
           "opens_at": null,
           "own_deadline": false,
@@ -867,7 +867,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "e7d86e50c744",
+          "hash": "c31a2719f7eb",
           "id": "q-prediction-aipipe-server",
           "opens_at": null,
           "own_deadline": false,
@@ -887,7 +887,7 @@
               "text": "Thursday, 5 November 2026 at 11:59:59 PM"
             }
           ],
-          "hash": "bdd5f102beba",
+          "hash": "aee17522e1a0",
           "id": "q-audio-tds-human-exchange",
           "opens_at": "2026-10-19T08:00:00+05:30",
           "own_deadline": true,
@@ -902,7 +902,7 @@
               "text": "Sunday, 1 November 2026 at 11:59:59 PM"
             }
           ],
-          "hash": "ac4f505f887a",
+          "hash": "610729342183",
           "id": "q-motion-air-ink",
           "opens_at": null,
           "own_deadline": true,
@@ -917,7 +917,7 @@
               "text": "Friday 23 October 2026, 12 noon"
             }
           ],
-          "hash": "6771f410d188",
+          "hash": "e04acc9308cf",
           "id": "q-trading-missing-invoice",
           "opens_at": null,
           "own_deadline": true,
@@ -932,7 +932,7 @@
               "text": "Monday, 26 October 2026, 11:59 PM"
             }
           ],
-          "hash": "d1b83fac008d",
+          "hash": "ecc786ba3627",
           "id": "q-face-expressions",
           "opens_at": null,
           "own_deadline": true,
@@ -957,7 +957,7 @@
               "text": "Monday 2 November 2026, midnight"
             }
           ],
-          "hash": "7a03c6a606bd",
+          "hash": "2ad3f98641a6",
           "id": "q-trading-human-exchange-r1",
           "opens_at": "2026-10-22T12:00:00+05:30",
           "own_deadline": true,
@@ -966,7 +966,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "0d3cea1fb004",
+          "hash": "7f21dd2fa693",
           "id": "q-trading-picture-story",
           "opens_at": null,
           "own_deadline": false,
@@ -975,7 +975,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "7308e29148b4",
+          "hash": "0e35b193f880",
           "id": "q-face-expression-classifier",
           "opens_at": null,
           "own_deadline": false,
@@ -984,7 +984,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "b571e2385a65",
+          "hash": "e0016741e87b",
           "id": "q-air-ink-classifier",
           "opens_at": null,
           "own_deadline": false,
@@ -1004,6 +1004,55 @@
     }
   },
   "history": [
+    {
+      "at": "2026-12-16T10:45:22+05:30",
+      "commits": [],
+      "items": [
+        "✏️ GA0 Q23 \"Deploy a POST analytics endpoint to Vercel\" wording was updated",
+        "✏️ GA1 Q1 \"VS Code Version\" wording was updated",
+        "✏️ GA1 Q2 \"Find the code in the response headers\" wording was updated",
+        "✏️ GA1 Q3 \"POST HTTP requests with uv\" wording was updated",
+        "✏️ GA1 Q4 \"Run command with npx\" wording was updated",
+        "✏️ GA1 Q5 \"Fix Broken JSON File\" wording was updated",
+        "✏️ GA1 Q6 \"Resolve 12-Factor Config Precedence\" wording was updated",
+        "✏️ GA1 Q7 \"Reorganize Files with Shell Commands\" wording was updated",
+        "✏️ GA1 Q8 \"Extract and Analyze CSV Sales Data from ZIP\" wording was updated",
+        "✏️ GA1 Q9 \"Host your portfolio on GitHub Pages\" wording was updated",
+        "✏️ GA1 Q10 \"Git Forensics: Recover the Leaked Token\" wording was updated",
+        "✏️ GA1 Q12 \"Decode it in the terminal (termlog)\" wording was updated",
+        "✏️ GA1 Q13 \"Build a Live MCP Server\" wording was updated",
+        "✏️ GA1 Q14 \"The Ledger Agent\" wording was updated",
+        "✏️ GA1 Q15 \"Geometric Reasoning: Tangram Silhouette Dissection\" wording was updated",
+        "✏️ GA2 Q15 \"Create a custom Ollama model (termlog)\" wording was updated",
+        "✏️ P1 Q1 \"Predict AI Pipe usage: 2–8 November 2026\" wording was updated",
+        "✏️ P1 Q2 \"TDS Human Exchange: Offer something useful\" wording was updated",
+        "✏️ P1 Q3 \"Motion games: Air Ink character drawing\" wording was updated",
+        "✏️ P1 Q4 \"Trading game: Reconcile the Missing Invoice\" wording was updated",
+        "✏️ P1 Q5 \"Capture 10 facial expressions (preparation for the next task)\" wording was updated",
+        "✏️ P1 Q6 \"Trading game: Human Exchange, Round 1\" wording was updated",
+        "✏️ P1 Q7 \"Trading game: Picture Stories\" wording was updated",
+        "✏️ P1 Q8 \"Train a face-expression classifier (10 bonus marks later)\" wording was updated",
+        "✏️ P1 Q9 \"Invisible Ink: read phone writing (10 bonus marks later)\" wording was updated",
+        "✏️ GA3 Q1 \"Guess your number\" wording was updated",
+        "✏️ GA3 Q2 \"A2A Invoice Agent: decide and act safely\" wording was updated",
+        "✏️ GA3 Q3 \"Safe AI Mailroom: check authority before acting\" wording was updated",
+        "✏️ GA3 Q4 \"Observable Incident Triage: diagnose before acting\" wording was updated",
+        "✏️ GA3 Q5 \"Trading game: Humans Only\" wording was updated",
+        "✏️ GA3 Q6 \"Reconstruct a famous face in 3D\" wording was updated",
+        "✏️ GA3 Q7 \"Morph two faces into a video\" wording was updated",
+        "✏️ GA3 Q8 \"Which faces are easiest to morph?\" wording was updated",
+        "✏️ GA4 Q1 \"Review classmates' GA3 faces (24 comparisons)\" wording was updated",
+        "✏️ GA4 Q2 \"Time Use Charts: make a data poster with your team, live (45 minutes)\" wording was updated",
+        "✏️ GA4 Q3 \"Invent an ROE question\" wording was updated",
+        "✏️ GA5 Q5 \"Time Use Charts: which data story would you share?\" wording was updated",
+        "✏️ GA6 Q1 \"Funny Singing Review\" wording was updated",
+        "✏️ GA6 Q2 \"The chart without a CSV\" wording was updated",
+        "✏️ GA6 Q3 \"Make a 10-second ad\" wording was updated",
+        "✏️ GA6 Q4 \"Show me something surprising about India\" wording was updated",
+        "✏️ GA6 Q5 \"How much can AI do for 3 cents?\" wording was updated",
+        "✏️ GA6 Q6 \"Judge your classmates' work\" wording was updated"
+      ]
+    },
     {
       "at": "2026-12-16T08:15:17+05:30",
       "commits": [],
