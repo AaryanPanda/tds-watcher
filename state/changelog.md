@@ -858,3 +858,11 @@ Diff — https://tds.s-anand.net/2026-09/:
 • ✏️ GA6 Q5 "How much can AI do for 3 cents?" wording was updated
 • ✏️ GA6 Q6 "Judge your classmates' work" wording was updated
 ```
+
+## TDS: 👀 GA7 is already live on the exam portal (11 questions), before the course page links it: https://exam.sanand.worke
+
+```
+📢 TDS 2026-09 update — Thu 17 Dec, 02:15 PM IST
+
+• 👀 GA7 is already live on the exam portal (11 questions), before the course page links it: https://exam.sanand.workers.dev/tds-2026-09-ga7
+```

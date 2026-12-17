@@ -1,6 +1,6 @@
 {
   "email_quota": {
-    "day": "2026-12-16",
+    "day": "2026-12-17",
     "sent": 24
   },
   "exams": {
@@ -845,6 +845,128 @@
         }
       ]
     },
+    "tds-2026-09-ga7": {
+      "first_seen": {
+        "q-cf-pages-deploy-server": null,
+        "q-cf-worker-deploy-server": null,
+        "q-cvss-score-server": null,
+        "q-diamond-price-mean": null,
+        "q-fix-idor-api-server": null,
+        "q-git-secret-review-server": null,
+        "q-hf-spaces-deploy-server": null,
+        "q-juice-shop-flags-server": null,
+        "q-jwt-triage-server": null,
+        "q-mcp-tool-review-server": null,
+        "q-telegram-bot-server": null
+      },
+      "info": {
+        "end": "2026-12-21T23:59:59.999+05:30",
+        "start": "2026-12-09T00:00:00+05:30",
+        "title": "TDS 2026 Sep GA7"
+      },
+      "label": "GA7",
+      "questions": [
+        {
+          "closes_at": null,
+          "dates": [],
+          "hash": "493b99f40010",
+          "id": "q-diamond-price-mean",
+          "opens_at": null,
+          "own_deadline": false,
+          "title": "Average diamond price"
+        },
+        {
+          "closes_at": null,
+          "dates": [],
+          "hash": "4a732ebe96b9",
+          "id": "q-cf-worker-deploy-server",
+          "opens_at": null,
+          "own_deadline": false,
+          "title": "Deploy an API on Cloudflare Workers"
+        },
+        {
+          "closes_at": null,
+          "dates": [],
+          "hash": "16b178d54c39",
+          "id": "q-cf-pages-deploy-server",
+          "opens_at": null,
+          "own_deadline": false,
+          "title": "Publish a page on Cloudflare Pages"
+        },
+        {
+          "closes_at": null,
+          "dates": [],
+          "hash": "ffc319586651",
+          "id": "q-hf-spaces-deploy-server",
+          "opens_at": null,
+          "own_deadline": false,
+          "title": "Deploy a static and a Gradio Space on Hugging Face"
+        },
+        {
+          "closes_at": null,
+          "dates": [],
+          "hash": "7dd444fd5974",
+          "id": "q-telegram-bot-server",
+          "opens_at": null,
+          "own_deadline": false,
+          "title": "Create a Telegram bot"
+        },
+        {
+          "closes_at": null,
+          "dates": [],
+          "hash": "c52538ab99d5",
+          "id": "q-juice-shop-flags-server",
+          "opens_at": null,
+          "own_deadline": false,
+          "title": "Capture three Juice Shop flags"
+        },
+        {
+          "closes_at": null,
+          "dates": [],
+          "hash": "11a5fbae3ff5",
+          "id": "q-fix-idor-api-server",
+          "opens_at": null,
+          "own_deadline": false,
+          "title": "Fix a leaky notes API"
+        },
+        {
+          "closes_at": null,
+          "dates": [],
+          "hash": "883763bb35d0",
+          "id": "q-jwt-triage-server",
+          "opens_at": null,
+          "own_deadline": false,
+          "title": "Triage eight JWTs"
+        },
+        {
+          "closes_at": null,
+          "dates": [],
+          "hash": "70a047ec2b87",
+          "id": "q-cvss-score-server",
+          "opens_at": null,
+          "own_deadline": false,
+          "title": "Score a vulnerability with CVSS 3.1"
+        },
+        {
+          "closes_at": null,
+          "dates": [],
+          "hash": "3721e59c9e88",
+          "id": "q-git-secret-review-server",
+          "opens_at": null,
+          "own_deadline": false,
+          "title": "Triage a credential in Git history"
+        },
+        {
+          "closes_at": null,
+          "dates": [],
+          "hash": "5d7cfe9d1133",
+          "id": "q-mcp-tool-review-server",
+          "opens_at": null,
+          "own_deadline": false,
+          "title": "Audit an MCP tool fingerprint"
+        }
+      ]
+    },
     "tds-2026-09-p1": {
       "first_seen": {
         "q-air-ink-classifier": "2026-11-11T11:15:16+05:30",
@@ -1004,6 +1126,13 @@
     }
   },
   "history": [
+    {
+      "at": "2026-12-17T14:15:16+05:30",
+      "commits": [],
+      "items": [
+        "👀 GA7 is already live on the exam portal (11 questions), before the course page links it: https://exam.sanand.workers.dev/tds-2026-09-ga7"
+      ]
+    },
     {
       "at": "2026-12-17T06:45:17+05:30",
       "commits": [],
