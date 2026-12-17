@@ -866,3 +866,19 @@ Diff — https://tds.s-anand.net/2026-09/:
 
 • 👀 GA7 is already live on the exam portal (11 questions), before the course page links it: https://exam.sanand.workers.dev/tds-2026-09-ga7
 ```
+
+## TDS: 🚀 GA7 (Week-7) is now LIVE: https://exam.sanand.workers.dev/tds-2026-09-ga7 (due Mon 21 Dec)
+
+```
+📢 TDS 2026-09 update — Thu 17 Dec, 08:45 PM IST
+
+• 🚀 GA7 (Week-7) is now LIVE: https://exam.sanand.workers.dev/tds-2026-09-ga7 (due Mon 21 Dec)
+
+Commits:
+  2026-12-17 20:35  Update Week-7 link format in README.md  (19417fd)
+
+Diff — 2026-09/README.md:
+  -| Week-7                                                   | **GA7**        |      — | Wed 09 Dec          | Mon 21 Dec          |
+  +| Week-7                                                   | [**GA7**][GA7] |      — | Wed 09 Dec          | Mon 21 Dec          |
+  +[GA7]: https://exam.sanand.workers.dev/tds-2026-09-ga7
+```

@@ -1127,6 +1127,19 @@
   },
   "history": [
     {
+      "at": "2026-12-17T20:45:23+05:30",
+      "commits": [
+        {
+          "date": "2026-12-17 20:35",
+          "msg": "Update Week-7 link format in README.md",
+          "sha": "19417fd"
+        }
+      ],
+      "items": [
+        "🚀 GA7 (Week-7) is now LIVE: https://exam.sanand.workers.dev/tds-2026-09-ga7 (due Mon 21 Dec)"
+      ]
+    },
+    {
       "at": "2026-12-17T14:15:16+05:30",
       "commits": [],
       "items": [
@@ -1719,6 +1732,6 @@
     "https://exam.sanand.workers.dev/tds-2026-09-p2": false,
     "https://exam.sanand.workers.dev/tds-2026-09-roe": false
   },
-  "repo_sha": "1cec9cda48edfaee6d16f86d4f64b2da67f768cc",
+  "repo_sha": "19417fd9705f44d956a306ce9f2bd4a09ba63c62",
   "term": "2026-09"
 }
