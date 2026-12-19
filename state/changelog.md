@@ -882,3 +882,18 @@ Diff — 2026-09/README.md:
   +| Week-7                                                   | [**GA7**][GA7] |      — | Wed 09 Dec          | Mon 21 Dec          |
   +[GA7]: https://exam.sanand.workers.dev/tds-2026-09-ga7
 ```
+
+## TDS: ✏️ GA6 Q1 "Funny Singing Review" wording was updated
+
+```
+📢 TDS 2026-09 update — Sat 19 Dec, 09:15 AM IST
+
+• ✏️ GA6 Q1 "Funny Singing Review" wording was updated
+• ✏️ GA6 Q2 "The chart without a CSV" wording was updated
+• ✏️ GA6 Q3 "Make a 10-second ad" wording was updated
+• ✏️ GA6 Q4 "Show me something surprising about India" wording was updated
+• ✏️ GA6 Q5 "How much can AI do for 3 cents?" wording was updated
+• ✏️ GA6 Q6 "Judge your classmates' work" wording was updated
+
+⏳ Due within 3 days: P2 due Mon 21 Dec; GA6 due Mon 21 Dec; GA7 due Mon 21 Dec
+```

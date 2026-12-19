@@ -792,7 +792,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "056a1fb11a31",
+          "hash": "ce93757a9d5d",
           "id": "q-funny-singing-review-server",
           "opens_at": null,
           "own_deadline": false,
@@ -801,7 +801,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "a6be8a145c9b",
+          "hash": "283a7981b020",
           "id": "q-night-chart-server",
           "opens_at": null,
           "own_deadline": false,
@@ -810,7 +810,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "ea7dc1001f90",
+          "hash": "6b0300d26e57",
           "id": "q-ga6-ad-server",
           "opens_at": null,
           "own_deadline": false,
@@ -819,7 +819,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "a34ef4a0c604",
+          "hash": "f833ffb608db",
           "id": "q-ga6-poster-server",
           "opens_at": null,
           "own_deadline": false,
@@ -828,7 +828,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "4c0908c712a9",
+          "hash": "100f79a5105d",
           "id": "q-ga6-animation-server",
           "opens_at": null,
           "own_deadline": false,
@@ -837,7 +837,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "4127dfff854c",
+          "hash": "0b72c759abb3",
           "id": "q-ga6-card-review-server",
           "opens_at": null,
           "own_deadline": false,
@@ -1126,6 +1126,18 @@
     }
   },
   "history": [
+    {
+      "at": "2026-12-19T09:15:20+05:30",
+      "commits": [],
+      "items": [
+        "✏️ GA6 Q1 \"Funny Singing Review\" wording was updated",
+        "✏️ GA6 Q2 \"The chart without a CSV\" wording was updated",
+        "✏️ GA6 Q3 \"Make a 10-second ad\" wording was updated",
+        "✏️ GA6 Q4 \"Show me something surprising about India\" wording was updated",
+        "✏️ GA6 Q5 \"How much can AI do for 3 cents?\" wording was updated",
+        "✏️ GA6 Q6 \"Judge your classmates' work\" wording was updated"
+      ]
+    },
     {
       "at": "2026-12-17T20:45:23+05:30",
       "commits": [
