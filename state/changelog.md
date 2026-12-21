@@ -912,3 +912,27 @@ Diff — 2026-09/README.md:
 
 ⏳ Due within 3 days: P2 due Mon 21 Dec; GA6 due Mon 21 Dec; GA7 due Mon 21 Dec
 ```
+
+## TDS: ⏰ GA7 (Week-7) deadline changed: Mon 21 Dec → Sat 26 Dec
+
+```
+📢 TDS 2026-09 update — Mon 21 Dec, 06:45 PM IST
+
+• ⏰ GA7 (Week-7) deadline changed: Mon 21 Dec → Sat 26 Dec
+• ⏰ GA7 deadline on the exam portal changed: Mon 21 Dec, 11:59 PM → Sat 26 Dec, 11:59 PM
+• ✏️ Course page changed: https://tds.s-anand.net/2026-09/
+
+⏳ Due within 3 days: P2 due Mon 21 Dec; GA6 due Mon 21 Dec
+
+Commits:
+  2026-12-21 18:41  Update Week-7 deadline from Mon 26 Dec to Sat 26 Dec  (8ef3127)
+  2026-12-21 18:40  Change Week-7 deadline to Mon 26 Dec  (18812d9)
+
+Diff — 2026-09/README.md:
+  -| Week-7                                                   | [**GA7**][GA7] |      — | Wed 09 Dec          | Mon 21 Dec          |
+  +| Week-7                                                   | [**GA7**][GA7] |      — | Wed 09 Dec          | Sat 26 Dec          |
+
+Diff — https://tds.s-anand.net/2026-09/:
+  -Week-7 | GA7 | — | Wed 09 Dec | Mon 21 Dec |
+  +Week-7 | GA7 | — | Wed 09 Dec | Sat 26 Dec |
+```
