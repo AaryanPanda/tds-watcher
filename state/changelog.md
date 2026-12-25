@@ -936,3 +936,13 @@ Diff — https://tds.s-anand.net/2026-09/:
   -Week-7 | GA7 | — | Wed 09 Dec | Mon 21 Dec |
   +Week-7 | GA7 | — | Wed 09 Dec | Sat 26 Dec |
 ```
+
+## TDS: 👀 GA8 is already live on the exam portal (10 questions), before the course page links it: https://exam.sanand.worke
+
+```
+📢 TDS 2026-09 update — Fri 25 Dec, 10:30 PM IST
+
+• 👀 GA8 is already live on the exam portal (10 questions), before the course page links it: https://exam.sanand.workers.dev/tds-2026-09-ga8
+
+⏳ Due within 3 days: GA7 due Sat 26 Dec
+```

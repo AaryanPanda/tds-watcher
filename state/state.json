@@ -1,6 +1,6 @@
 {
   "email_quota": {
-    "day": "2026-12-21",
+    "day": "2026-12-25",
     "sent": 24
   },
   "exams": {
@@ -967,6 +967,118 @@
         }
       ]
     },
+    "tds-2026-09-ga8": {
+      "first_seen": {
+        "q-burn-notice-server": null,
+        "q-codebreaker-server": null,
+        "q-deep-research-server": null,
+        "q-durable-resume-server": null,
+        "q-formaliser-gauntlet-server": null,
+        "q-merkle-vault-server": null,
+        "q-phish-desk-server": null,
+        "q-spec-game-server": null,
+        "q-tds-video-finder-server": null,
+        "q-tiniest-brain-server": null
+      },
+      "info": {
+        "end": "2027-01-03T23:59:59.999+05:30",
+        "start": "2026-12-23T00:00:00+05:30",
+        "title": "TDS 2026 Sep GA8"
+      },
+      "label": "GA8",
+      "questions": [
+        {
+          "closes_at": null,
+          "dates": [],
+          "hash": "dab3ffc13fde",
+          "id": "q-burn-notice-server",
+          "opens_at": null,
+          "own_deadline": false,
+          "title": "Burn Notice: Chain Three Bugs to the Flag"
+        },
+        {
+          "closes_at": null,
+          "dates": [],
+          "hash": "8c8187249a93",
+          "id": "q-phish-desk-server",
+          "opens_at": null,
+          "own_deadline": false,
+          "title": "Phish or Not: Headless Triage Desk (API only)"
+        },
+        {
+          "closes_at": null,
+          "dates": [],
+          "hash": "751ab6e981f5",
+          "id": "q-deep-research-server",
+          "opens_at": null,
+          "own_deadline": false,
+          "title": "Deep Research Desk: Trace the Authorised Funding Chain"
+        },
+        {
+          "closes_at": null,
+          "dates": [],
+          "hash": "ebd49847fb45",
+          "id": "q-formaliser-gauntlet-server",
+          "opens_at": null,
+          "own_deadline": false,
+          "title": "The Formaliser's Gauntlet: Turn a Messy Brief into a Provably Correct Schedule"
+        },
+        {
+          "closes_at": null,
+          "dates": [],
+          "hash": "bdc557e110ee",
+          "id": "q-spec-game-server",
+          "opens_at": null,
+          "own_deadline": false,
+          "title": "The Specification Game: Elicit the Real Spec from a Vague, Self-Contradicting Client"
+        },
+        {
+          "closes_at": null,
+          "dates": [],
+          "hash": "976d6d62f608",
+          "id": "q-durable-resume-server",
+          "opens_at": null,
+          "own_deadline": false,
+          "title": "The Durable Ledger: Build an Endpoint that Survives Crash-Retries Exactly Once"
+        },
+        {
+          "closes_at": null,
+          "dates": [],
+          "hash": "dca12600ee54",
+          "id": "q-merkle-vault-server",
+          "opens_at": null,
+          "own_deadline": false,
+          "title": "The Merkle Vault: Build the Data Structure Behind Git, Blockchains & Certificate Transparency"
+        },
+        {
+          "closes_at": null,
+          "dates": [],
+          "hash": "910cb6ad0cb1",
+          "id": "q-codebreaker-server",
+          "opens_at": null,
+          "own_deadline": false,
+          "title": "The Codebreaker: Deploy a Solver That Out-Deduces Us at Bulls & Cows"
+        },
+        {
+          "closes_at": null,
+          "dates": [],
+          "hash": "a943d8068749",
+          "id": "q-tds-video-finder-server",
+          "opens_at": null,
+          "own_deadline": false,
+          "title": "Skill Quest: Teach a Small Model to Find the Moment in the TDS Videos"
+        },
+        {
+          "closes_at": null,
+          "dates": [],
+          "hash": "5e22cc8cda1b",
+          "id": "q-tiniest-brain-server",
+          "opens_at": null,
+          "own_deadline": false,
+          "title": "The tiniest brain"
+        }
+      ]
+    },
     "tds-2026-09-p1": {
       "first_seen": {
         "q-air-ink-classifier": "2026-11-11T11:15:16+05:30",
@@ -1126,6 +1238,13 @@
     }
   },
   "history": [
+    {
+      "at": "2026-12-25T22:30:22+05:30",
+      "commits": [],
+      "items": [
+        "👀 GA8 is already live on the exam portal (10 questions), before the course page links it: https://exam.sanand.workers.dev/tds-2026-09-ga8"
+      ]
+    },
     {
       "at": "2026-12-21T18:45:22+05:30",
       "commits": [
