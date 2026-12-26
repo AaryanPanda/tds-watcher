@@ -946,3 +946,34 @@ Diff — https://tds.s-anand.net/2026-09/:
 
 ⏳ Due within 3 days: GA7 due Sat 26 Dec
 ```
+
+## TDS: 🚀 GA8 (Week-8) is now LIVE: https://exam.sanand.workers.dev/tds-2026-09-ga8 (due Sun 03 Jan)
+
+```
+📢 TDS 2026-09 update — Sat 26 Dec, 08:15 PM IST
+
+• 🚀 GA8 (Week-8) is now LIVE: https://exam.sanand.workers.dev/tds-2026-09-ga8 (due Sun 03 Jan)
+• ⏰ GA8 (Week-8) deadline changed: Mon 28 Dec → Sun 03 Jan
+• 📅 GA8 (Week-8) release date changed: — → Thu 24 Dec
+• ✏️ Course page changed: https://tds.s-anand.net/2026-09/
+
+⏳ Due within 3 days: GA7 due Sat 26 Dec
+
+Commits:
+  2026-12-26 20:10  Update README.md  (bf88e6b)
+
+Diff — 2026-09/README.md:
+  -| Week-8                                                   | **GA8**        |      — |                     | Mon 28 Dec          |
+  -| Remote Online Exam                                       | [**ROE**][RO1]<br>[ROE practice][Roe Practice] |    20% | Sun 29 Nov, 1:00 PM | Enter before 1:15 PM. 45 min from entry |
+  +| Week-8                                                   | [**GA8**][GA8] |      — | Thu 24 Dec          | Sun 03 Jan          |
+  +| Remote Online Exam                                       | [**ROE**][ROE]<br>[ROE practice][Roe Practice] |    20% | Sun 29 Nov, 1:00 PM | Enter before 1:15 PM. 45 min from entry |
+  +[GA8]: https://exam.sanand.workers.dev/tds-2026-09-ga8
+  -[RO1]: https://exam.sanand.workers.dev/tds-2026-09-roe
+  +[ROE]: https://exam.sanand.workers.dev/tds-2026-09-roe
+
+Diff — https://tds.s-anand.net/2026-09/:
+  -Week-8 | GA8 | — | | Mon 28 Dec |
+  +Week-8 | GA8 | — | Thu 24 Dec | Sun 03 Jan |
+  -ROE (Sun 29 Nov) : open the ROE and sign in with your IIT Madras account. You can enter the maze from 1:00 PM until just before 1:15 PM IST. You get 45 minutes from when you enter (enter at 1:14 PM and you play until 1:59 PM), plus any time you earn in the maze. Save your result on the exam page by 2:00 PM. AI agents, code, automation and sharing solvers are allowed. Some tasks need you to work with other students. The maze keeps every mark on its server, so your marks count even if your browser closes or Save fails. Time accommodations appear in the maze by themselves.
+  +ROE (Sun 29 Nov) : open the [ROE][RO1] and sign in with your IIT Madras account. You can enter the maze from 1:00 PM until just before 1:15 PM IST. You get 45 minutes from when you enter (enter at 1:14 PM and you play until 1:59 PM), plus any time you earn in the maze. Save your result on the exam page by 2:00 PM. AI agents, code, automation and sharing solvers are allowed. Some tasks need you to work with other students. The maze keeps every mark on its server, so your marks count even if your browser closes or Save fails. Time accommodations appear in the maze by themselves.
+```
