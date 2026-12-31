@@ -990,7 +990,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "dab3ffc13fde",
+          "hash": "5bedd4a47561",
           "id": "q-burn-notice-server",
           "opens_at": null,
           "own_deadline": false,
@@ -999,7 +999,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "8c8187249a93",
+          "hash": "9143d59c2680",
           "id": "q-phish-desk-server",
           "opens_at": null,
           "own_deadline": false,
@@ -1008,7 +1008,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "751ab6e981f5",
+          "hash": "250e7bb1c7d7",
           "id": "q-deep-research-server",
           "opens_at": null,
           "own_deadline": false,
@@ -1053,7 +1053,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "910cb6ad0cb1",
+          "hash": "84bd0288214c",
           "id": "q-codebreaker-server",
           "opens_at": null,
           "own_deadline": false,
@@ -1062,7 +1062,7 @@
         {
           "closes_at": null,
           "dates": [],
-          "hash": "a943d8068749",
+          "hash": "dced84bef517",
           "id": "q-tds-video-finder-server",
           "opens_at": null,
           "own_deadline": false,
@@ -1238,6 +1238,17 @@
     }
   },
   "history": [
+    {
+      "at": "2026-12-31T20:30:21+05:30",
+      "commits": [],
+      "items": [
+        "✏️ GA8 Q1 \"Burn Notice: Chain Three Bugs to the Flag\" wording was updated",
+        "✏️ GA8 Q2 \"Phish or Not: Headless Triage Desk (API only)\" wording was updated",
+        "✏️ GA8 Q3 \"Deep Research Desk: Trace the Authorised Funding Chain\" wording was updated",
+        "✏️ GA8 Q8 \"The Codebreaker: Deploy a Solver That Out-Deduces Us at Bulls & Cows\" wording was updated",
+        "✏️ GA8 Q9 \"Skill Quest: Teach a Small Model to Find the Moment in the TDS Videos\" wording was updated"
+      ]
+    },
     {
       "at": "2026-12-26T20:15:21+05:30",
       "commits": [

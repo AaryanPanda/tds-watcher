@@ -977,3 +977,15 @@ Diff — https://tds.s-anand.net/2026-09/:
   -ROE (Sun 29 Nov) : open the ROE and sign in with your IIT Madras account. You can enter the maze from 1:00 PM until just before 1:15 PM IST. You get 45 minutes from when you enter (enter at 1:14 PM and you play until 1:59 PM), plus any time you earn in the maze. Save your result on the exam page by 2:00 PM. AI agents, code, automation and sharing solvers are allowed. Some tasks need you to work with other students. The maze keeps every mark on its server, so your marks count even if your browser closes or Save fails. Time accommodations appear in the maze by themselves.
   +ROE (Sun 29 Nov) : open the [ROE][RO1] and sign in with your IIT Madras account. You can enter the maze from 1:00 PM until just before 1:15 PM IST. You get 45 minutes from when you enter (enter at 1:14 PM and you play until 1:59 PM), plus any time you earn in the maze. Save your result on the exam page by 2:00 PM. AI agents, code, automation and sharing solvers are allowed. Some tasks need you to work with other students. The maze keeps every mark on its server, so your marks count even if your browser closes or Save fails. Time accommodations appear in the maze by themselves.
 ```
+
+## TDS: ✏️ GA8 Q1 "Burn Notice: Chain Three Bugs to the Flag" wording was updated
+
+```
+📢 TDS 2026-09 update — Thu 31 Dec, 08:30 PM IST
+
+• ✏️ GA8 Q1 "Burn Notice: Chain Three Bugs to the Flag" wording was updated
+• ✏️ GA8 Q2 "Phish or Not: Headless Triage Desk (API only)" wording was updated
+• ✏️ GA8 Q3 "Deep Research Desk: Trace the Authorised Funding Chain" wording was updated
+• ✏️ GA8 Q8 "The Codebreaker: Deploy a Solver That Out-Deduces Us at Bulls & Cows" wording was updated
+• ✏️ GA8 Q9 "Skill Quest: Teach a Small Model to Find the Moment in the TDS Videos" wording was updated
+```
